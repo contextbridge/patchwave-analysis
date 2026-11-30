@@ -103,7 +103,7 @@
     "p-map": "^7.1.1",
     "pino": "^10.4.0",
     "pino-pretty": "^13.2.0",
-    "posthog-node": "^5.74.0",
+    "posthog-node": "^6.0.6",
     "radix-ui": "^1.8.1",
     "react": "^19",
     "react-dom": "^19",
