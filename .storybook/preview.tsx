@@ -10,11 +10,6 @@ const preview: Preview = {
       },
     },
     backgrounds: { disable: true },
-    options: {
-      storySort: {
-        order: ['Report', ['App', 'Sample']],
-      },
-    },
   },
 };
 
