@@ -59,7 +59,7 @@
     "@graphql-typed-document-node/core": "^3.2.0",
     "@octokit/graphql-schema": "^16.0.0",
     "@octokit/plugin-paginate-rest": "^16.0.0",
-    "@octokit/types": "^18.0.0",
+    "@octokit/types": "^19.0.0",
     "@storybook/react-vite": "^10.6.9",
     "@tailwindcss/vite": "^4.3.5",
     "@testing-library/jest-dom": "^8.0.0",
