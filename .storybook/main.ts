@@ -10,6 +10,7 @@ const config: StorybookConfig = {
   // on Vite, so the Tailwind v4 Vite plugin is wired in here rather than via a
   // root vite.config.ts (which would also leak into the vitest browser config).
   viteFinal: (viteConfig) => mergeConfig(viteConfig, { plugins: [tailwindcss()] }),
+  storySorts: [{ order: ['Report', ['App', 'Sample']] }],
 };
 
 export default config;

@@ -1,5 +1,6 @@
 import baseConfig from '@contextbridge-ai/eslint-config/base';
 import { defineConfig } from 'eslint/config';
+import storybook from 'eslint-plugin-storybook';
 
 // Flat-config array-valued rules (like no-restricted-syntax) are REPLACED, not
 // merged, when a later matching block sets the same rule. Keep the shared
@@ -48,6 +49,7 @@ const processRestrictedProperties = [
 
 export default defineConfig(
   ...baseConfig,
+  ...storybook.configs['flat/recommended'],
   {
     ignores: [
       'dist/**',
