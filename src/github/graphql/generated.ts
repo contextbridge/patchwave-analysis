@@ -24,10 +24,7 @@ export type DependabotPrsSearchQuery = { search: { issueCount: number, pageInfo:
       | { __typename: 'Issue' }
       | { __typename: 'MarketplaceListing' }
       | { __typename: 'Organization' }
-      | { __typename: 'PullRequest', number: number, title: string, state: PullRequestState, createdAt: string, closedAt: string | null, mergedAt: string | null, url: string, baseRefName: string, headRefName: string, repository: { name: string, owner:
-            | { login: string }
-            | { login: string }
-           }, author:
+      | { __typename: 'PullRequest', number: number, title: string, state: PullRequestState, createdAt: string, closedAt: string | null, mergedAt: string | null, url: string, baseRefName: string, headRefName: string, repository: { name: string, owner: { login: string } }, author:
           | { __typename: 'Bot', login: string }
           | { __typename: 'EnterpriseUserAccount', login: string }
           | { __typename: 'Mannequin', login: string }
