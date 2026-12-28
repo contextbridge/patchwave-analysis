@@ -62,6 +62,15 @@ export default defineConfig(
     ],
   },
   {
+    languageOptions: {
+      parserOptions: {
+        projectService: {
+          EXPERIMENTAL_backend: 'tsgo',
+        },
+      },
+    },
+  },
+  {
     rules: {
       'no-restricted-syntax': ['error', ...dateRestrictedSelectors],
     },
